@@ -59,10 +59,6 @@ On live stripe.com this recovers the issuing card's four-pass composite, its sha
 - `--gpu hardware` uses the real GPU (macOS: Metal; Linux: Vulkan, untested). The default, SwiftShader, is slower but gives the same pixels on every machine.
 - It clones what you point it at. Fonts, images and code from another site still belong to their owners; make sure you may use what you copy.
 
-## Credits
-
-Based on [reanimate](https://github.com/NiazMorshed2007/reanimate) by Niaz Morshed (MIT). See [NOTICE.md](NOTICE.md). The original repo has the website with live examples.
-
 ## License
 
-[MIT](LICENSE).
+[MIT](LICENSE). The comparison image shows parts of stripe.com beside study copies. snoozey is not affiliated with or endorsed by Stripe.
